@@ -73,23 +73,6 @@
    - OpenAI 兼容客户端（Cherry Studio、Cursor、NextChat 等）：API 地址填 &lt;code&gt;https://api.zroute.cc&lt;/code&gt;（需要手动写完整路径的客户端，请在其后补上 `/v1` 后缀）。
    - Claude 原生客户端（Claude Code CLI、Cline / Roo Code 的 Anthropic 模式）：直接填根地址 &lt;code&gt;https://api.zroute.cc&lt;/code&gt;，**不要加 `/v1`**。
 
-Python（OpenAI SDK）最小调用示例：
-
-```python
-from openai import OpenAI
-
-client = OpenAI(
-    base_url=&quot;https://api.zroute.cc&quot; + &quot;/v1&quot;,
-    api_key=&quot;sk-你的零度路由令牌&quot;,
-)
-
-resp = client.chat.completions.create(
-    model=&quot;deepseek-v4.1-flash&quot;,  # 具体模型名请以模型广场实时列表为准
-    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;你好，请介绍一下零度路由。&quot;}],
-)
-print(resp.choices[0].message.content)
-```
-
 &gt; 更多 **Claude Code、OpenAI Codex CLI、Cherry Studio、Cursor、Cline** 的完整图文配置步骤，请直接查看站内 [开发者接入文档](https://zroute.cc/about)。
 
 ---
