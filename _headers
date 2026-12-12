@@ -1,0 +1,27 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/content.json
+  Cache-Control: public, max-age=300
+  Access-Control-Allow-Origin: *
+
+/meta.json
+  Cache-Control: public, max-age=3600
+  Access-Control-Allow-Origin: *
+
+/staic/*
+  Cache-Control: public, max-age=300
+  Access-Control-Allow-Origin: *
+
+/atom.xml
+  Cache-Control: public, max-age=600
+
+/sitemap.xml
+  Cache-Control: public, max-age=3600
+
+/baidusitemap.xml
+  Cache-Control: public, max-age=3600
